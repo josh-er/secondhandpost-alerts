@@ -1,0 +1,543 @@
+{
+ "products": {
+  "15400517828721": {
+   "available": true,
+   "created_at": "2026-10-06T02:57:37-05:00",
+   "handle": "citizen-brick-bagel-bro-onion",
+   "price": 25.0,
+   "title": "Citizen Brick Bagel Bro (Onion)"
+  },
+  "15400542830705": {
+   "available": true,
+   "created_at": "2026-10-06T03:59:21-05:00",
+   "handle": "mr-j-joker-joaquin-phoenix-version",
+   "price": 45.0,
+   "title": "Mr. J Brick Joker (Joaquin Phoenix version)"
+  },
+  "15400595652721": {
+   "available": true,
+   "created_at": "2026-10-06T06:31:39-05:00",
+   "handle": "day-dream-brick-szayelapporo-granz",
+   "price": 59.0,
+   "title": "Day Dream Brick Szayelapporo Granz"
+  },
+  "15411366428785": {
+   "available": true,
+   "created_at": "2026-10-14T04:44:52-05:00",
+   "handle": "printer-toner-customs-ptc-crimson-chancellor-palpatine",
+   "price": 40.0,
+   "title": "Printer Toner Customs (PTC) Crimson Chancellor Palpatine"
+  },
+  "15434531242097": {
+   "available": true,
+   "created_at": "2026-10-23T04:46:00-05:00",
+   "handle": "howe-brick-charizard-pokemon-only",
+   "price": 33.0,
+   "title": "Howe Brick Charizard (Pokemon only)"
+  },
+  "15517304750193": {
+   "available": true,
+   "created_at": "2026-11-27T12:49:12-06:00",
+   "handle": "avfigures-k-2so-droid-star-wars",
+   "price": 49.0,
+   "title": "AVFigures K-2SO Droid (Star Wars)"
+  },
+  "15517315563633": {
+   "available": false,
+   "created_at": "2026-11-27T13:04:10-06:00",
+   "handle": "batbricks-the-puppeteer-2nd-edition",
+   "price": 60.0,
+   "title": "Batbricks The Puppeteer (2nd Edition)"
+  },
+  "15517326311537": {
+   "available": false,
+   "created_at": "2026-11-27T13:17:15-06:00",
+   "handle": "batbricks-the-puppeteer-black-edition",
+   "price": 65.0,
+   "title": "Batbricks The Puppeteer (Black Edition)"
+  },
+  "15517332602993": {
+   "available": false,
+   "created_at": "2026-11-27T13:20:22-06:00",
+   "handle": "batbricks-the-puppeteer-version-ii",
+   "price": 65.0,
+   "title": "Batbricks The Puppeteer (Version II)"
+  },
+  "15539528695921": {
+   "available": false,
+   "created_at": "2026-12-04T09:29:02-06:00",
+   "handle": "jin-iron-man-mk-47-mark-xlvii-open-armor-metallic-red",
+   "price": 99.0,
+   "title": "JIN Iron Man Mk 47 (Mark XLVII) - Open Armor (Metallic Red)"
+  },
+  "15539531710577": {
+   "available": false,
+   "created_at": "2026-12-04T09:30:46-06:00",
+   "handle": "jin-iron-man-mk-47-mark-xlvii-open-armor-white-variant",
+   "price": 99.0,
+   "title": "JIN Iron Man Mk 47 (Mark XLVII) - Open Armor (White Variant)"
+  },
+  "15539537739889": {
+   "available": true,
+   "created_at": "2026-12-04T09:48:53-06:00",
+   "handle": "hera-brick-storm-x-men-white-body-accessory",
+   "price": 40.0,
+   "title": "Hera Brick Storm (X-Men) - White Body Accessory"
+  },
+  "15540862550129": {
+   "available": true,
+   "created_at": "2026-12-05T04:24:21-06:00",
+   "handle": "jaka-unbreakable-variant-2-invincible",
+   "price": 64.0,
+   "title": "Jaka Unbreakable Variant #2 (Invincible)"
+  },
+  "15540907016305": {
+   "available": true,
+   "created_at": "2026-12-05T06:01:12-06:00",
+   "handle": "lego-alignment-minifigure-glow-in-the-dark-parts",
+   "price": 75.0,
+   "title": "LEGO Alignment Minifigure (Glow in the Dark Parts)"
+  },
+  "15540915470449": {
+   "available": false,
+   "created_at": "2026-12-05T06:07:14-06:00",
+   "handle": "d-made-iron-throne-accessory-game-of-thrones",
+   "price": 25.0,
+   "title": "D MADE Iron Throne Accessory (Game of Thrones)"
+  },
+  "15548961554545": {
+   "available": false,
+   "created_at": "2026-12-08T03:30:20-06:00",
+   "handle": "citizen-brick-3-figure-set-sealed-on-card",
+   "price": 49.0,
+   "title": "Citizen Brick 3 Figure Set: Sealed on Card"
+  },
+  "15549737926769": {
+   "available": false,
+   "created_at": "2026-12-08T14:46:51-06:00",
+   "handle": "brickarms-wunderwaffe-collection-3-piece-lot",
+   "price": 95.0,
+   "title": "Brickarms Wunderwaffe Collection (3 Piece Lot)"
+  },
+  "15549798875249": {
+   "available": false,
+   "created_at": "2026-12-08T15:31:36-06:00",
+   "handle": "minibigs-fig-collection-1",
+   "price": 75.0,
+   "title": "miniBigs Fig Collection #1"
+  },
+  "15549801496689": {
+   "available": false,
+   "created_at": "2026-12-08T15:39:33-06:00",
+   "handle": "minibigs-fig-collection-2",
+   "price": 75.0,
+   "title": "miniBigs Fig Collection #2"
+  },
+  "15549802905713": {
+   "available": false,
+   "created_at": "2026-12-08T15:42:18-06:00",
+   "handle": "minibigs-fig-collection-3",
+   "price": 55.0,
+   "title": "miniBigs Fig Collection #3"
+  },
+  "15549805133937": {
+   "available": false,
+   "created_at": "2026-12-08T15:43:41-06:00",
+   "handle": "minibigs-fig-collection-4",
+   "price": 65.0,
+   "title": "miniBigs Fig Collection #4"
+  },
+  "15549805690993": {
+   "available": false,
+   "created_at": "2026-12-08T15:45:38-06:00",
+   "handle": "minibigs-fig-collection-5",
+   "price": 60.0,
+   "title": "miniBigs Fig Collection #5"
+  },
+  "15550584094833": {
+   "available": true,
+   "created_at": "2026-12-08T23:25:00-06:00",
+   "handle": "liberty-brick-pokemon-acerola-set",
+   "price": 79.0,
+   "title": "Liberty Brick Pokemon Acerola Deluxe Set"
+  },
+  "15550931009649": {
+   "available": false,
+   "created_at": "2026-12-08T23:58:03-06:00",
+   "handle": "minibigs-fig-collection-6",
+   "price": 45.0,
+   "title": "miniBigs Fig Collection #6"
+  },
+  "15551506874481": {
+   "available": true,
+   "created_at": "2026-12-09T03:39:55-06:00",
+   "handle": "feelings-thor-endgame-accessories-set",
+   "price": 25.0,
+   "title": "Feelings Thor Endgame Accessories Set (Includes Head)"
+  },
+  "15551526404209": {
+   "available": true,
+   "created_at": "2026-12-09T03:43:51-06:00",
+   "handle": "feelings-thor-endgame-accessories-set-1",
+   "price": 20.0,
+   "title": "Feelings Thor Endgame Accessories Set"
+  },
+  "15551533613169": {
+   "available": false,
+   "created_at": "2026-12-09T03:45:21-06:00",
+   "handle": "feelings-spider-man-iron-spider-tom-holland-head",
+   "price": 89.0,
+   "title": "Feelings Spider-Man (Iron Spider) + Tom Holland Head (Rare!)"
+  },
+  "15551558221937": {
+   "available": false,
+   "created_at": "2026-12-09T03:50:06-06:00",
+   "handle": "feelings-spider-man-integrated-suit-tom-holland-head-rare",
+   "price": 50.0,
+   "title": "Feelings Spider-Man (Integrated Suit) + Tom Holland Head (Rare!)"
+  },
+  "15551567888497": {
+   "available": true,
+   "created_at": "2026-12-09T03:51:52-06:00",
+   "handle": "feelings-spider-man-integrated-suit-1",
+   "price": 35.0,
+   "title": "Feelings Spider-Man (Integrated Suit)"
+  },
+  "15551575162993": {
+   "available": true,
+   "created_at": "2026-12-09T03:52:59-06:00",
+   "handle": "feelings-spider-man-accessories-pack-1",
+   "price": 27.0,
+   "title": "Feelings Spider-Man Accessories Pack 1"
+  },
+  "15551590760561": {
+   "available": false,
+   "created_at": "2026-12-09T03:55:43-06:00",
+   "handle": "feelings-spider-man-accessories-pack-2",
+   "price": 27.0,
+   "title": "Feelings Spider-Man Accessories Pack 2"
+  },
+  "15551609372785": {
+   "available": false,
+   "created_at": "2026-12-09T03:59:04-06:00",
+   "handle": "feelings-captain-america-avengers-endgame",
+   "price": 39.0,
+   "title": "Feelings Captain America (Avengers Endgame)"
+  },
+  "15551626215537": {
+   "available": true,
+   "created_at": "2026-12-09T04:02:16-06:00",
+   "handle": "feelings-captain-america-accessories-pack",
+   "price": 33.0,
+   "title": "Feelings Captain America Accessories Pack"
+  },
+  "15551723044977": {
+   "available": false,
+   "created_at": "2026-12-09T04:24:03-06:00",
+   "handle": "goldbricks-promotional-minifigure-collection",
+   "price": 39.0,
+   "title": "Goldbricks (Tier One) Promotional Minifigure Collection"
+  },
+  "7174358696049": {
+   "available": true,
+   "created_at": "2024-06-10T12:27:41-05:00",
+   "handle": "lifebrick-fifa-world-cup-laeeb",
+   "price": 29.0,
+   "title": "Lifebrick FIFA World Cup La'eeb"
+  },
+  "7210311680113": {
+   "available": true,
+   "created_at": "2024-07-20T23:01:18-05:00",
+   "handle": "re-born-fifa-world-cup-laeeb",
+   "price": 19.0,
+   "title": "RE:Born FIFA World Cup La'eeb"
+  },
+  "7313078386801": {
+   "available": true,
+   "created_at": "2025-01-12T06:40:42-06:00",
+   "handle": "handiharo-general-liu-bei-the-three-kingdoms-pre-order",
+   "price": 124.0,
+   "title": "HandiHaro General Liu Bei (The Three Kingdoms) GREAT DEAL!"
+  },
+  "7565071482993": {
+   "available": false,
+   "created_at": "2025-12-26T08:27:16-06:00",
+   "handle": "citizen-brick-christmas-pajama-man-bunny",
+   "price": 25.0,
+   "title": "Citizen Brick Christmas Pajama Man & Bunny (2025)"
+  },
+  "7565074956401": {
+   "available": true,
+   "created_at": "2025-12-26T08:41:32-06:00",
+   "handle": "pcb-baby-yoda-v2-pod-galactic-child-v2-regular-pose",
+   "price": 75.0,
+   "title": "PCB Baby Yoda V2 + Pod (Galactic Child V2, Regular Pose)"
+  },
+  "7565076594801": {
+   "available": true,
+   "created_at": "2025-12-26T08:45:26-06:00",
+   "handle": "pcb-baby-yoda-v2-pod-galactic-child-v2-training-pose-1",
+   "price": 75.0,
+   "title": "PCB Baby Yoda V2 + Pod (Galactic Child V2, Training Pose)"
+  },
+  "7565107855473": {
+   "available": true,
+   "created_at": "2025-12-26T12:00:53-06:00",
+   "handle": "shprs-078",
+   "price": 20.0,
+   "title": "SHPRS 078"
+  },
+  "7750327369841": {
+   "available": false,
+   "created_at": "2026-07-06T03:07:21-05:00",
+   "handle": "cb-cheesehead-medium-nougat-variant",
+   "price": 36.0,
+   "title": "CB Cheesehead (Medium Nougat Variant)"
+  },
+  "7755794612337": {
+   "available": false,
+   "created_at": "2026-07-09T09:45:32-05:00",
+   "handle": "dream-brick-james-reece-the-terminal-list-tv-show",
+   "price": 39.0,
+   "title": "Dream Brick James Reece (The Terminal List TV Show)"
+  },
+  "7759755247729": {
+   "available": true,
+   "created_at": "2026-07-11T01:16:51-05:00",
+   "handle": "tmc011",
+   "price": 15.0,
+   "title": "TMC011"
+  },
+  "7759777497201": {
+   "available": true,
+   "created_at": "2026-07-11T01:30:06-05:00",
+   "handle": "tmc032",
+   "price": 15.0,
+   "title": "TMC032"
+  },
+  "7759779168369": {
+   "available": true,
+   "created_at": "2026-07-11T01:31:00-05:00",
+   "handle": "tmc034",
+   "price": 9.0,
+   "title": "TMC034"
+  },
+  "7759788179569": {
+   "available": true,
+   "created_at": "2026-07-11T01:35:42-05:00",
+   "handle": "tmc045",
+   "price": 9.0,
+   "title": "TMC045"
+  },
+  "7760005988465": {
+   "available": true,
+   "created_at": "2026-07-11T04:21:32-05:00",
+   "handle": "minifigs-factory-master-chief-v2-armored",
+   "price": 45.0,
+   "title": "Minifigs Factory Master Chief (V2 Armored)"
+  },
+  "7765216166001": {
+   "available": true,
+   "created_at": "2026-07-16T16:43:08-05:00",
+   "handle": "tmc050",
+   "price": 25.0,
+   "title": "TMC050"
+  },
+  "7765216264305": {
+   "available": true,
+   "created_at": "2026-07-16T16:43:50-05:00",
+   "handle": "tmc051",
+   "price": 25.0,
+   "title": "TMC051"
+  },
+  "7765216297073": {
+   "available": true,
+   "created_at": "2026-07-16T16:44:18-05:00",
+   "handle": "tmc052",
+   "price": 25.0,
+   "title": "TMC052"
+  },
+  "7765216395377": {
+   "available": true,
+   "created_at": "2026-07-16T16:45:29-05:00",
+   "handle": "tmc055",
+   "price": 25.0,
+   "title": "TMC055"
+  },
+  "7765454291057": {
+   "available": true,
+   "created_at": "2026-07-17T01:30:24-05:00",
+   "handle": "rais-customs-galen-erso-dark-green-variant",
+   "price": 25.0,
+   "title": "Ra'is Customs Galen Erso (Dark Green Variant)"
+  },
+  "7765454946417": {
+   "available": true,
+   "created_at": "2026-07-17T01:33:14-05:00",
+   "handle": "rais-customs-galen-erso-young-version",
+   "price": 15.0,
+   "title": "Ra'is Customs Galen Erso (Young Version)"
+  },
+  "7772412903537": {
+   "available": true,
+   "created_at": "2026-07-23T23:41:29-05:00",
+   "handle": "minifigure_dreams-toy-story-4-forky-character",
+   "price": 25.0,
+   "title": "Minifigure_Dreams Toy Story 4 Forky Character"
+  },
+  "7772415131761": {
+   "available": true,
+   "created_at": "2026-07-23T23:50:27-05:00",
+   "handle": "true-red-studio-assorted-heads",
+   "price": 25.0,
+   "title": "True Red Studio Assorted Heads"
+  },
+  "7772505145457": {
+   "available": true,
+   "created_at": "2026-07-24T03:08:12-05:00",
+   "handle": "onlinesailin-aquaman",
+   "price": 19.0,
+   "title": "onlinesailin Aquaman"
+  },
+  "7792955162737": {
+   "available": true,
+   "created_at": "2026-08-06T01:16:32-05:00",
+   "handle": "brickmania-d-day-us-infantry",
+   "price": 15.0,
+   "title": "Brickmania D-Day US Infantry"
+  },
+  "7793020076145": {
+   "available": true,
+   "created_at": "2026-08-06T02:30:34-05:00",
+   "handle": "brickmania-king-tiger-commander-v1",
+   "price": 59.0,
+   "title": "Brickmania King Tiger Commander V1"
+  },
+  "7793035903089": {
+   "available": true,
+   "created_at": "2026-08-06T02:41:43-05:00",
+   "handle": "brickmania-1st-mn-volunteer-at-gettysburg",
+   "price": 35.0,
+   "title": "Brickmania 1st MN Volunteer at Gettysburg"
+  },
+  "7793128276081": {
+   "available": true,
+   "created_at": "2026-08-06T04:37:45-05:00",
+   "handle": "brick-warp-pmc-forward-observer-collectors-edition",
+   "price": 35.0,
+   "title": "Brick Warp PMC Forward Observer (Collector's Edition)"
+  },
+  "7794199855217": {
+   "available": true,
+   "created_at": "2026-08-07T04:59:55-05:00",
+   "handle": "brickarms-mini-nuke",
+   "price": 7.0,
+   "title": "Brickarms Mini Nuke"
+  },
+  "7794203754609": {
+   "available": true,
+   "created_at": "2026-08-07T05:09:09-05:00",
+   "handle": "brickarms-reloaded-ghoulie-apoc-revolver",
+   "price": 9.0,
+   "title": "Brickarms Reloaded Ghoulie APOC Revolver"
+  },
+  "7794700124273": {
+   "available": true,
+   "created_at": "2026-08-07T23:11:15-05:00",
+   "handle": "brickarms-6520-10mm-autoloader-copy",
+   "price": 10.0,
+   "title": "Brickarms Ghoulie APOC Revolver 001"
+  },
+  "7794749374577": {
+   "available": true,
+   "created_at": "2026-08-08T02:08:49-05:00",
+   "handle": "brickarms-heavy-assault-carbine-hac-042",
+   "price": 30.0,
+   "title": "Brickarms HAC (Glow in the Dark) 042"
+  },
+  "7794803703921": {
+   "available": true,
+   "created_at": "2026-08-08T04:11:57-05:00",
+   "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-076",
+   "price": 20.0,
+   "title": "Brickarms Fallout Mini Nuke Glow in the Dark 076"
+  },
+  "7794803900529": {
+   "available": true,
+   "created_at": "2026-08-08T04:13:53-05:00",
+   "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-077",
+   "price": 28.0,
+   "title": "Brickarms Fallout Mini Nuke Glow in the Dark 077"
+  },
+  "7794804260977": {
+   "available": true,
+   "created_at": "2026-08-08T04:14:54-05:00",
+   "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-078",
+   "price": 28.0,
+   "title": "Brickarms Fallout Mini Nuke Glow in the Dark 078"
+  },
+  "7794831818865": {
+   "available": true,
+   "created_at": "2026-08-08T04:49:14-05:00",
+   "handle": "brick-tactical-m42-fat-man-overmold-blue",
+   "price": 35.0,
+   "title": "Brick Tactical M42 FAT MAN (Overmold - Blue)"
+  },
+  "7794832015473": {
+   "available": true,
+   "created_at": "2026-08-08T04:50:19-05:00",
+   "handle": "brick-tactical-m42-fat-man-overmold-yellow-green",
+   "price": 35.0,
+   "title": "Brick Tactical M42 FAT MAN (Overmold - Yellow/Green)"
+  },
+  "7794842665073": {
+   "available": true,
+   "created_at": "2026-08-08T05:41:19-05:00",
+   "handle": "brickarms-fallout-mini-nuke-random-selection",
+   "price": 5.0,
+   "title": "Brickarms Fallout Mini Nuke (Random Selection)"
+  },
+  "7815350386801": {
+   "available": false,
+   "created_at": "2026-08-28T08:47:05-05:00",
+   "handle": "crosscheck-xc-spider-man-peter-b-version",
+   "price": 59.0,
+   "title": "Crosscheck (XC) Spider-Man (Peter B and May)"
+  },
+  "7822432567409": {
+   "available": true,
+   "created_at": "2026-09-04T05:34:04-05:00",
+   "handle": "baggles-hera-syndulla-aspiring-pilot",
+   "price": 35.0,
+   "title": "Baggles Hera Syndulla (Aspiring Pilot)"
+  },
+  "7838658429041": {
+   "available": true,
+   "created_at": "2026-09-17T06:08:35-05:00",
+   "handle": "hnbrick-navy-seal-pad-printed",
+   "price": 39.0,
+   "title": "HNBrick Navy Seal Multicam TDU (Pad-Printed)"
+  },
+  "7839077335153": {
+   "available": true,
+   "created_at": "2026-09-17T21:54:21-05:00",
+   "handle": "baggles-6th-anniversary-enamel-coin",
+   "price": 15.0,
+   "title": "Baggles 6th Anniversary Enamel Coin"
+  },
+  "8490756079729": {
+   "available": true,
+   "created_at": "2026-09-22T15:24:47-05:00",
+   "handle": "pcb-limited-edition-gold-series-torso-blue",
+   "price": 25.0,
+   "title": "PCB Limited Edition Gold Series Hoodie Torso (Blue)"
+  },
+  "8490760732785": {
+   "available": false,
+   "created_at": "2026-09-22T15:29:27-05:00",
+   "handle": "pcb-limited-edition-gold-series-hoodie-torso-gold",
+   "price": 30.0,
+   "title": "PCB Limited Edition Gold Series Hoodie Torso (Gold)"
+  }
+ }
+}
