@@ -1,5 +1,12 @@
 {
  "products": {
+  "15400517828721": {
+   "available": true,
+   "created_at": "2026-10-06T02:57:37-05:00",
+   "handle": "citizen-brick-bagel-bro-onion",
+   "price": 25.0,
+   "title": "Citizen Brick Bagel Bro (Onion)"
+  },
   "15400542830705": {
    "available": true,
    "created_at": "2026-10-06T03:59:21-05:00",
