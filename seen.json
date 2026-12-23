@@ -8,7 +8,7 @@
    "title": "Citizen Brick Bagel Bro (Onion)"
   },
   "15400542830705": {
-   "available": true,
+   "available": false,
    "created_at": "2026-10-06T03:59:21-05:00",
    "handle": "mr-j-joker-joaquin-phoenix-version",
    "price": 45.0,
@@ -251,6 +251,55 @@
    "handle": "goldbricks-promotional-minifigure-collection",
    "price": 39.0,
    "title": "Goldbricks (Tier One) Promotional Minifigure Collection"
+  },
+  "15610945667185": {
+   "available": true,
+   "created_at": "2026-12-22T23:14:07-06:00",
+   "handle": "handiharo-captain-america-the-winter-soldier-1",
+   "price": 150.0,
+   "title": "HandiHaro Captain America: The Winter Soldier"
+  },
+  "15611078115441": {
+   "available": true,
+   "created_at": "2026-12-23T00:02:04-06:00",
+   "handle": "jin-ultron-what-if-version-ships-on-january-5",
+   "price": 225.0,
+   "title": "JIN Ultron (What If...? Version) - Ships January 5"
+  },
+  "15611095711857": {
+   "available": true,
+   "created_at": "2026-12-23T00:08:38-06:00",
+   "handle": "jin-galactus-special-edition-gold-ship-january-5",
+   "price": 95.0,
+   "title": "JIN Galactus (Special Edition Gold) - Ships January 5"
+  },
+  "15611107803249": {
+   "available": true,
+   "created_at": "2026-12-23T00:12:13-06:00",
+   "handle": "jin-galactus-special-edition-gray-ships-january-5",
+   "price": 95.0,
+   "title": "JIN Galactus (Special Edition Gray) - Ships January 5"
+  },
+  "15611122516081": {
+   "available": true,
+   "created_at": "2026-12-23T00:17:07-06:00",
+   "handle": "jin-joker-big-version",
+   "price": 85.0,
+   "title": "JIN Joker (Big Version) - Ships January 5"
+  },
+  "15611195883633": {
+   "available": false,
+   "created_at": "2026-12-23T00:41:22-06:00",
+   "handle": "abnormal-joker-bank-robber-ships-january-5",
+   "price": 125.0,
+   "title": "Abnormal Joker (Bank Robber) - Ships January 5"
+  },
+  "15611732689009": {
+   "available": true,
+   "created_at": "2026-12-23T02:57:42-06:00",
+   "handle": "funny-brick-daredevil-the-man-without-fear",
+   "price": 65.0,
+   "title": "Funny Brick Daredevil (The Man Without Fear)"
   },
   "7174358696049": {
    "available": false,
