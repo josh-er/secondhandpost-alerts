@@ -5,6 +5,7 @@
    "created_at": "2026-10-06T02:57:37-05:00",
    "handle": "citizen-brick-bagel-bro-onion",
    "price": 25.0,
+   "published_at": "2026-10-06T02:58:13-05:00",
    "title": "Citizen Brick Bagel Bro (Onion)"
   },
   "15400542830705": {
@@ -12,6 +13,7 @@
    "created_at": "2026-10-06T03:59:21-05:00",
    "handle": "mr-j-joker-joaquin-phoenix-version",
    "price": 45.0,
+   "published_at": "2026-12-08T14:36:36-06:00",
    "title": "Mr. J Brick Joker (Joaquin Phoenix version)"
   },
   "15400595652721": {
@@ -19,6 +21,7 @@
    "created_at": "2026-10-06T06:31:39-05:00",
    "handle": "day-dream-brick-szayelapporo-granz",
    "price": 59.0,
+   "published_at": "2026-10-06T06:32:58-05:00",
    "title": "Day Dream Brick Szayelapporo Granz"
   },
   "15411366428785": {
@@ -33,6 +36,7 @@
    "created_at": "2026-10-23T04:46:00-05:00",
    "handle": "howe-brick-charizard-pokemon-only",
    "price": 33.0,
+   "published_at": "2026-10-23T04:47:53-05:00",
    "title": "Howe Brick Charizard (Pokemon only)"
   },
   "15517304750193": {
@@ -89,6 +93,7 @@
    "created_at": "2026-12-05T04:24:21-06:00",
    "handle": "jaka-unbreakable-variant-2-invincible",
    "price": 64.0,
+   "published_at": "2026-12-05T04:26:18-06:00",
    "title": "Jaka Unbreakable Variant #2 (Invincible)"
   },
   "15540885323889": {
@@ -103,6 +108,7 @@
    "created_at": "2026-12-05T05:52:43-06:00",
    "handle": "jin-cyclops-metallic-comics-edition",
    "price": 175.0,
+   "published_at": "2026-12-23T21:18:39-06:00",
    "title": "JIN Cyclops (Metallic) - Comics Edition"
   },
   "15540907016305": {
@@ -110,6 +116,7 @@
    "created_at": "2026-12-05T06:01:12-06:00",
    "handle": "lego-alignment-minifigure-glow-in-the-dark-parts",
    "price": 75.0,
+   "published_at": "2026-12-05T06:03:24-06:00",
    "title": "LEGO Alignment Minifigure (Glow in the Dark Parts)"
   },
   "15540915470449": {
@@ -173,6 +180,7 @@
    "created_at": "2026-12-08T23:25:00-06:00",
    "handle": "liberty-brick-pokemon-acerola-set",
    "price": 79.0,
+   "published_at": "2026-12-08T23:28:34-06:00",
    "title": "Liberty Brick Pokemon Acerola Deluxe Set"
   },
   "15550931009649": {
@@ -257,6 +265,7 @@
    "created_at": "2026-12-22T23:14:07-06:00",
    "handle": "handiharo-captain-america-the-winter-soldier-1",
    "price": 150.0,
+   "published_at": "2026-12-22T23:18:05-06:00",
    "title": "HandiHaro Captain America: The Winter Soldier"
   },
   "15611078115441": {
@@ -264,6 +273,7 @@
    "created_at": "2026-12-23T00:02:04-06:00",
    "handle": "jin-ultron-what-if-version-ships-on-january-5",
    "price": 225.0,
+   "published_at": "2026-12-23T00:05:51-06:00",
    "title": "JIN Ultron (What If...? Version) - Ships January 5"
   },
   "15611095711857": {
@@ -271,6 +281,7 @@
    "created_at": "2026-12-23T00:08:38-06:00",
    "handle": "jin-galactus-special-edition-gold-ship-january-5",
    "price": 95.0,
+   "published_at": "2026-12-23T00:11:50-06:00",
    "title": "JIN Galactus (Special Edition Gold) - Ships January 5"
   },
   "15611107803249": {
@@ -278,6 +289,7 @@
    "created_at": "2026-12-23T00:12:13-06:00",
    "handle": "jin-galactus-special-edition-gray-ships-january-5",
    "price": 95.0,
+   "published_at": "2026-12-23T00:13:08-06:00",
    "title": "JIN Galactus (Special Edition Gray) - Ships January 5"
   },
   "15611122516081": {
@@ -285,6 +297,7 @@
    "created_at": "2026-12-23T00:17:07-06:00",
    "handle": "jin-joker-big-version",
    "price": 85.0,
+   "published_at": "2026-12-23T00:19:58-06:00",
    "title": "JIN Joker (Big Version) - Ships January 5"
   },
   "15611195883633": {
@@ -292,6 +305,7 @@
    "created_at": "2026-12-23T00:41:22-06:00",
    "handle": "abnormal-joker-bank-robber-ships-january-5",
    "price": 125.0,
+   "published_at": "2026-12-23T00:49:01-06:00",
    "title": "Abnormal Joker (Bank Robber) - Ships January 5"
   },
   "15611732689009": {
@@ -299,6 +313,7 @@
    "created_at": "2026-12-23T02:57:42-06:00",
    "handle": "funny-brick-daredevil-the-man-without-fear",
    "price": 65.0,
+   "published_at": "2026-12-23T03:00:01-06:00",
    "title": "Funny Brick Daredevil (The Man Without Fear)"
   },
   "15613314302065": {
@@ -306,6 +321,7 @@
    "created_at": "2026-12-23T18:26:25-06:00",
    "handle": "handiharo-zhao-zilong-the-three-kingdoms-special-edition-black",
    "price": 225.0,
+   "published_at": "2026-12-23T18:33:36-06:00",
    "title": "HandiHaro Zhao Zilong (The Three Kingdoms) Special Edition Black"
   },
   "7174358696049": {
@@ -320,6 +336,7 @@
    "created_at": "2024-07-20T23:01:18-05:00",
    "handle": "re-born-fifa-world-cup-laeeb",
    "price": 19.0,
+   "published_at": "2024-07-20T23:02:24-05:00",
    "title": "RE:Born FIFA World Cup La'eeb"
   },
   "7313078386801": {
@@ -327,6 +344,7 @@
    "created_at": "2025-01-12T06:40:42-06:00",
    "handle": "handiharo-general-liu-bei-the-three-kingdoms-pre-order",
    "price": 124.0,
+   "published_at": "2025-08-24T00:43:37-05:00",
    "title": "HandiHaro General Liu Bei (The Three Kingdoms) GREAT DEAL!"
   },
   "7565071482993": {
@@ -341,6 +359,7 @@
    "created_at": "2025-12-26T08:41:32-06:00",
    "handle": "pcb-baby-yoda-v2-pod-galactic-child-v2-regular-pose",
    "price": 75.0,
+   "published_at": "2026-04-12T22:11:42-05:00",
    "title": "PCB Baby Yoda V2 + Pod (Galactic Child V2, Regular Pose)"
   },
   "7565076594801": {
@@ -348,6 +367,7 @@
    "created_at": "2025-12-26T08:45:26-06:00",
    "handle": "pcb-baby-yoda-v2-pod-galactic-child-v2-training-pose-1",
    "price": 75.0,
+   "published_at": "2026-04-12T22:10:43-05:00",
    "title": "PCB Baby Yoda V2 + Pod (Galactic Child V2, Training Pose)"
   },
   "7565107855473": {
@@ -355,6 +375,7 @@
    "created_at": "2025-12-26T12:00:53-06:00",
    "handle": "shprs-078",
    "price": 20.0,
+   "published_at": "2025-12-26T12:01:10-06:00",
    "title": "SHPRS 078"
   },
   "7750327369841": {
@@ -376,6 +397,7 @@
    "created_at": "2026-07-11T01:16:51-05:00",
    "handle": "tmc011",
    "price": 15.0,
+   "published_at": "2026-07-11T08:00:18-05:00",
    "title": "TMC011"
   },
   "7759777497201": {
@@ -383,6 +405,7 @@
    "created_at": "2026-07-11T01:30:06-05:00",
    "handle": "tmc032",
    "price": 15.0,
+   "published_at": "2026-07-11T08:00:25-05:00",
    "title": "TMC032"
   },
   "7759779168369": {
@@ -390,6 +413,7 @@
    "created_at": "2026-07-11T01:31:00-05:00",
    "handle": "tmc034",
    "price": 9.0,
+   "published_at": "2026-07-11T08:00:25-05:00",
    "title": "TMC034"
   },
   "7759788179569": {
@@ -397,6 +421,7 @@
    "created_at": "2026-07-11T01:35:42-05:00",
    "handle": "tmc045",
    "price": 9.0,
+   "published_at": "2026-07-11T08:00:29-05:00",
    "title": "TMC045"
   },
   "7760005988465": {
@@ -404,6 +429,7 @@
    "created_at": "2026-07-11T04:21:32-05:00",
    "handle": "minifigs-factory-master-chief-v2-armored",
    "price": 45.0,
+   "published_at": "2026-07-11T08:00:39-05:00",
    "title": "Minifigs Factory Master Chief (V2 Armored)"
   },
   "7765216166001": {
@@ -411,6 +437,7 @@
    "created_at": "2026-07-16T16:43:08-05:00",
    "handle": "tmc050",
    "price": 25.0,
+   "published_at": "2026-07-16T16:43:08-05:00",
    "title": "TMC050"
   },
   "7765216264305": {
@@ -418,6 +445,7 @@
    "created_at": "2026-07-16T16:43:50-05:00",
    "handle": "tmc051",
    "price": 25.0,
+   "published_at": "2026-07-16T16:43:50-05:00",
    "title": "TMC051"
   },
   "7765216297073": {
@@ -425,6 +453,7 @@
    "created_at": "2026-07-16T16:44:18-05:00",
    "handle": "tmc052",
    "price": 25.0,
+   "published_at": "2026-07-16T16:44:18-05:00",
    "title": "TMC052"
   },
   "7765216395377": {
@@ -432,6 +461,7 @@
    "created_at": "2026-07-16T16:45:29-05:00",
    "handle": "tmc055",
    "price": 25.0,
+   "published_at": "2026-07-16T16:45:29-05:00",
    "title": "TMC055"
   },
   "7765454291057": {
@@ -439,6 +469,7 @@
    "created_at": "2026-07-17T01:30:24-05:00",
    "handle": "rais-customs-galen-erso-dark-green-variant",
    "price": 25.0,
+   "published_at": "2026-07-17T01:32:17-05:00",
    "title": "Ra'is Customs Galen Erso (Dark Green Variant)"
   },
   "7765454946417": {
@@ -446,6 +477,7 @@
    "created_at": "2026-07-17T01:33:14-05:00",
    "handle": "rais-customs-galen-erso-young-version",
    "price": 15.0,
+   "published_at": "2026-07-17T01:33:14-05:00",
    "title": "Ra'is Customs Galen Erso (Young Version)"
   },
   "7772412903537": {
@@ -453,6 +485,7 @@
    "created_at": "2026-07-23T23:41:29-05:00",
    "handle": "minifigure_dreams-toy-story-4-forky-character",
    "price": 25.0,
+   "published_at": "2026-07-24T08:00:22-05:00",
    "title": "Minifigure_Dreams Toy Story 4 Forky Character"
   },
   "7772415131761": {
@@ -460,6 +493,7 @@
    "created_at": "2026-07-23T23:50:27-05:00",
    "handle": "true-red-studio-assorted-heads",
    "price": 25.0,
+   "published_at": "2026-07-24T08:00:23-05:00",
    "title": "True Red Studio Assorted Heads"
   },
   "7772505145457": {
@@ -467,6 +501,7 @@
    "created_at": "2026-07-24T03:08:12-05:00",
    "handle": "onlinesailin-aquaman",
    "price": 19.0,
+   "published_at": "2026-07-24T08:00:30-05:00",
    "title": "onlinesailin Aquaman"
   },
   "7792955162737": {
@@ -474,6 +509,7 @@
    "created_at": "2026-08-06T01:16:32-05:00",
    "handle": "brickmania-d-day-us-infantry",
    "price": 15.0,
+   "published_at": "2026-08-08T10:00:02-05:00",
    "title": "Brickmania D-Day US Infantry"
   },
   "7793020076145": {
@@ -481,6 +517,7 @@
    "created_at": "2026-08-06T02:30:34-05:00",
    "handle": "brickmania-king-tiger-commander-v1",
    "price": 59.0,
+   "published_at": "2026-08-08T10:00:09-05:00",
    "title": "Brickmania King Tiger Commander V1"
   },
   "7793035903089": {
@@ -488,6 +525,7 @@
    "created_at": "2026-08-06T02:41:43-05:00",
    "handle": "brickmania-1st-mn-volunteer-at-gettysburg",
    "price": 35.0,
+   "published_at": "2026-08-08T10:00:10-05:00",
    "title": "Brickmania 1st MN Volunteer at Gettysburg"
   },
   "7793128276081": {
@@ -495,6 +533,7 @@
    "created_at": "2026-08-06T04:37:45-05:00",
    "handle": "brick-warp-pmc-forward-observer-collectors-edition",
    "price": 35.0,
+   "published_at": "2026-08-08T10:00:22-05:00",
    "title": "Brick Warp PMC Forward Observer (Collector's Edition)"
   },
   "7794199855217": {
@@ -502,6 +541,7 @@
    "created_at": "2026-08-07T04:59:55-05:00",
    "handle": "brickarms-mini-nuke",
    "price": 7.0,
+   "published_at": "2026-08-08T10:00:23-05:00",
    "title": "Brickarms Mini Nuke"
   },
   "7794203754609": {
@@ -509,6 +549,7 @@
    "created_at": "2026-08-07T05:09:09-05:00",
    "handle": "brickarms-reloaded-ghoulie-apoc-revolver",
    "price": 9.0,
+   "published_at": "2026-08-08T10:00:23-05:00",
    "title": "Brickarms Reloaded Ghoulie APOC Revolver"
   },
   "7794700124273": {
@@ -516,6 +557,7 @@
    "created_at": "2026-08-07T23:11:15-05:00",
    "handle": "brickarms-6520-10mm-autoloader-copy",
    "price": 10.0,
+   "published_at": "2026-08-08T10:00:24-05:00",
    "title": "Brickarms Ghoulie APOC Revolver 001"
   },
   "7794749374577": {
@@ -523,6 +565,7 @@
    "created_at": "2026-08-08T02:08:49-05:00",
    "handle": "brickarms-heavy-assault-carbine-hac-042",
    "price": 30.0,
+   "published_at": "2026-08-08T10:00:40-05:00",
    "title": "Brickarms HAC (Glow in the Dark) 042"
   },
   "7794803703921": {
@@ -530,6 +573,7 @@
    "created_at": "2026-08-08T04:11:57-05:00",
    "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-076",
    "price": 20.0,
+   "published_at": "2026-08-08T10:00:52-05:00",
    "title": "Brickarms Fallout Mini Nuke Glow in the Dark 076"
   },
   "7794803900529": {
@@ -537,6 +581,7 @@
    "created_at": "2026-08-08T04:13:53-05:00",
    "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-077",
    "price": 28.0,
+   "published_at": "2026-08-08T10:00:53-05:00",
    "title": "Brickarms Fallout Mini Nuke Glow in the Dark 077"
   },
   "7794804260977": {
@@ -544,6 +589,7 @@
    "created_at": "2026-08-08T04:14:54-05:00",
    "handle": "brickarms-fallout-mini-nuke-glow-in-the-dark-078",
    "price": 28.0,
+   "published_at": "2026-08-08T10:00:53-05:00",
    "title": "Brickarms Fallout Mini Nuke Glow in the Dark 078"
   },
   "7794831818865": {
@@ -551,6 +597,7 @@
    "created_at": "2026-08-08T04:49:14-05:00",
    "handle": "brick-tactical-m42-fat-man-overmold-blue",
    "price": 35.0,
+   "published_at": "2026-08-08T10:00:57-05:00",
    "title": "Brick Tactical M42 FAT MAN (Overmold - Blue)"
   },
   "7794832015473": {
@@ -558,6 +605,7 @@
    "created_at": "2026-08-08T04:50:19-05:00",
    "handle": "brick-tactical-m42-fat-man-overmold-yellow-green",
    "price": 35.0,
+   "published_at": "2026-08-08T10:00:57-05:00",
    "title": "Brick Tactical M42 FAT MAN (Overmold - Yellow/Green)"
   },
   "7794842665073": {
@@ -565,6 +613,7 @@
    "created_at": "2026-08-08T05:41:19-05:00",
    "handle": "brickarms-fallout-mini-nuke-random-selection",
    "price": 5.0,
+   "published_at": "2026-08-08T10:00:59-05:00",
    "title": "Brickarms Fallout Mini Nuke (Random Selection)"
   },
   "7815350386801": {
@@ -579,6 +628,7 @@
    "created_at": "2026-09-04T05:34:04-05:00",
    "handle": "baggles-hera-syndulla-aspiring-pilot",
    "price": 35.0,
+   "published_at": "2026-12-05T04:34:56-06:00",
    "title": "Baggles Hera Syndulla (Aspiring Pilot)"
   },
   "7838658429041": {
@@ -586,6 +636,7 @@
    "created_at": "2026-09-17T06:08:35-05:00",
    "handle": "hnbrick-navy-seal-pad-printed",
    "price": 39.0,
+   "published_at": "2026-09-17T06:14:25-05:00",
    "title": "HNBrick Navy Seal Multicam TDU (Pad-Printed)"
   },
   "7839077335153": {
@@ -593,6 +644,7 @@
    "created_at": "2026-09-17T21:54:21-05:00",
    "handle": "baggles-6th-anniversary-enamel-coin",
    "price": 15.0,
+   "published_at": "2026-09-17T21:56:03-05:00",
    "title": "Baggles 6th Anniversary Enamel Coin"
   },
   "8490756079729": {
@@ -600,6 +652,7 @@
    "created_at": "2026-09-22T15:24:47-05:00",
    "handle": "pcb-limited-edition-gold-series-torso-blue",
    "price": 25.0,
+   "published_at": "2026-10-06T02:36:19-05:00",
    "title": "PCB Limited Edition Gold Series Hoodie Torso (Blue)"
   },
   "8490760732785": {
