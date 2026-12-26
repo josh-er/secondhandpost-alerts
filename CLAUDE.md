@@ -33,6 +33,7 @@ The site runs on Shopify.
 - An empty catalog stops the run with an error. This prevents a false alert on every item.
 - The repo is public because GitHub Actions is free only for public repos. A private repo gets 2,000 free minutes per month, and a 5-minute schedule needs about 8,600.
 - The repo must hold no secrets and no personal data.
+- Relisted items: an item already in `seen.json` whose `published_at` becomes newer, and that is available, triggers a RELISTED alert. Sold-out relists do not alert. The site's own "newest" sort probably uses the publish date, so this matches how the owner checks by hand.
 
 ## Bugs fixed
 
@@ -50,10 +51,11 @@ Local check without email: `python3 check.py --dry-run` (prints the email, does 
 
 ## Known limits
 
-- GitHub's scheduler can delay runs by several minutes and sometimes skips runs.
+- GitHub's own scheduler skipped most runs (51 runs in 11 days). A cron-job.org job now starts the workflow every 5 minutes through the GitHub API (workflow_dispatch). It uses a fine-grained token with Actions write access to this repo only. The token expires about 1 year after 2026-12-25. If runs stop, check the cron-job.org failure notice and renew the token. The GitHub schedule stays as a backup.
+- GitHub's Actions terms bar serverless computing and use unrelated to the software project. A website checker is a gray area. If GitHub restricts Actions, move the script to another host.
 - GitHub disables scheduled workflows in a public repo after 60 days with no repo activity. `seen.json` changes often, which should prevent this. If emails stop, open the Actions tab and re-enable the workflow.
 - Gmail may send alerts to spam. Check there first if an alert is missing.
 
-## Status (2026-12-13)
+## Status (2026-12-25)
 
-Live and tested. The email test passed. Runs every 5 minutes. `actions/checkout` is at v5.
+Live. A cron-job.org timer starts a run every 5 minutes. Relisted-item alerts added. `actions/checkout` is at v5.

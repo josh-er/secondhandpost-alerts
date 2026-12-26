@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Email an alert when secondhandpost.com lists a new item or restocks one.
+"""Email an alert when secondhandpost.com lists a new item, restocks one, or relists one.
 
 Reads the public Shopify catalog JSON, compares it to seen.json, and sends one
-email that lists new products and products that changed from sold out to
-available. Uses only the Python standard library.
+email that lists new products, products that changed from sold out to
+available, and products that were published again while available. Uses only
+the Python standard library.
 
 Environment variables (not needed with --dry-run):
   GMAIL_USER          Gmail address that sends the email
@@ -19,6 +20,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
 from email.message import EmailMessage
 
 SITE = "https://secondhandpost.com"
@@ -67,6 +69,7 @@ def normalize(raw_products):
             "title": product.get("title", ""),
             "handle": product.get("handle", ""),
             "created_at": product.get("created_at", ""),
+            "published_at": product.get("published_at") or "",
             "price": min(prices) if prices else None,
             "available": any(v.get("available") for v in variants),
         }
@@ -87,20 +90,35 @@ def save_state(products):
         handle.write("\n")
 
 
+def parse_time(text):
+    try:
+        return datetime.fromisoformat(text)
+    except (TypeError, ValueError):
+        return None
+
+
 def find_changes(previous, current):
-    """Return (new_items, restocked_items), newest first."""
+    """Return (new_items, restocked_items, relisted_items), newest first."""
     new_items = []
     restocked = []
+    relisted = []
     for product_id, item in current.items():
         old = previous.get(product_id)
         if old is None:
             new_items.append(item)
         elif item["available"] and not old.get("available", False):
             restocked.append(item)
+        elif item["available"]:
+            # Old entries from before this field existed have no time. They are skipped once.
+            old_time = parse_time(old.get("published_at"))
+            new_time = parse_time(item.get("published_at"))
+            if old_time and new_time and new_time > old_time:
+                relisted.append(item)
     newest_first = lambda item: item["created_at"]
     new_items.sort(key=newest_first, reverse=True)
     restocked.sort(key=newest_first, reverse=True)
-    return new_items, restocked
+    relisted.sort(key=lambda item: item["published_at"], reverse=True)
+    return new_items, restocked, relisted
 
 
 def merge_state(previous, current):
@@ -120,17 +138,18 @@ def format_line(item):
     return f"- {item['title']} ({price})\n  {SITE}/products/{item['handle']}"
 
 
-def build_email(new_items, restocked):
+def build_email(new_items, restocked, relisted):
     sections = []
-    if new_items:
-        sections.append("NEW\n" + "\n".join(format_line(i) for i in new_items))
-    if restocked:
-        sections.append("BACK IN STOCK\n" + "\n".join(format_line(i) for i in restocked))
     parts = []
     if new_items:
+        sections.append("NEW\n" + "\n".join(format_line(i) for i in new_items))
         parts.append(f"{len(new_items)} new")
     if restocked:
+        sections.append("BACK IN STOCK\n" + "\n".join(format_line(i) for i in restocked))
         parts.append(f"{len(restocked)} back in stock")
+    if relisted:
+        sections.append("RELISTED\n" + "\n".join(format_line(i) for i in relisted))
+        parts.append(f"{len(relisted)} relisted")
     subject = "secondhandpost: " + ", ".join(parts)
     return subject, "\n\n".join(sections) + "\n"
 
@@ -168,9 +187,9 @@ def main():
             save_state(current)
         return 0
 
-    new_items, restocked = find_changes(previous, current)
-    if new_items or restocked:
-        subject, body = build_email(new_items, restocked)
+    new_items, restocked, relisted = find_changes(previous, current)
+    if new_items or restocked or relisted:
+        subject, body = build_email(new_items, restocked, relisted)
         if args.dry_run:
             print(subject + "\n\n" + body)
         else:
